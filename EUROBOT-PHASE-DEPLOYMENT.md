@@ -1,0 +1,28 @@
+### Phase 1 - Lyric Discovery and Analysis
+- Web scraping
+- Word frequency
+- Phrase grouping
+
+### Phase 2 - Lyric Modeling
+- Markov Chain Model
+
+### Phase 3 - Musical Discovery and Analysis
+- (?) Chord and arpeggiation identification (how automated can this be?)
+
+### Phase 4 - Music Generation
+- Neural Network training??
+
+### Phase 5 - Melody/Vocal Generation
+
+### Phase 6 - Para Para Routine Classification
+- Define Para Para moves
+- Make dataset of moves mapped to music/lyrics
+
+### Phase 7 - Para Para Routine Generation
+
+### Phase 8 - ????
+
+### Phase 9 - PROFIT!!!!
+
+
+### Phase X.1 - [Hidden Stage] Eurobeat Artist Name Generator
