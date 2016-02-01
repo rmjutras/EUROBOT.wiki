@@ -1,0 +1,5 @@
+Welcome to the EUROBOT wiki!
+
+Project roadmap:
+[[EUROBOT PHASE DEPLOYMENT]]
+
