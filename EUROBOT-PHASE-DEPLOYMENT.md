@@ -5,6 +5,7 @@
 
 ### Phase 2 - Lyric Modeling
 - Markov Chain Model
+- Neural net?
 
 ### Phase 3 - Musical Discovery and Analysis
 - (?) Chord and arpeggiation identification (how automated can this be?)
