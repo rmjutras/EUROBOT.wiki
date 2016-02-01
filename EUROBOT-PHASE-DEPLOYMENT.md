@@ -4,8 +4,8 @@
 - Phrase grouping
 
 ### Phase 2 - Lyric Modeling
-- Markov Chain Model
-- Neural net?
+- Lexical Analysis
+- Natural Language Toolkit
 
 ### Phase 3 - Musical Discovery and Analysis
 - (?) Chord and arpeggiation identification (how automated can this be?)
