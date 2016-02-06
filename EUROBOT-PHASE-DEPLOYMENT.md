@@ -22,6 +22,9 @@
     - Generation of tones
 
 ### Phase 5 - Melody/Vocal Generation
+- Lyric generation
+    - Context-free grammar?
+    - Syllable counting and grouping
 - Voice synthesis software
 
 ### Phase 6 - Para Para Routine Classification
