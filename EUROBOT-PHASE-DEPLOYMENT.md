@@ -8,12 +8,21 @@
 - Natural Language Toolkit
 
 ### Phase 3 - Musical Discovery and Analysis
-- (?) Chord and arpeggiation identification (how automated can this be?)
+- Determine source for music
+    - Google search? Youtube?
+- Download and analyze tracks
+    - Chord and arpeggiation identification
+    - Track component identification
 
 ### Phase 4 - Music Generation
-- Neural Network training??
+- Generate new note structures
+    - Neural Network training??
+- Synthesis
+    - Instrument selection
+    - Generation of tones
 
 ### Phase 5 - Melody/Vocal Generation
+- Voice synthesis software
 
 ### Phase 6 - Para Para Routine Classification
 - Define Para Para moves
