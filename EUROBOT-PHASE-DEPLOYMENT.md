@@ -6,17 +6,19 @@
 ### Phase 2 - Lyric Modeling
 - Lexical Analysis
 - Natural Language Toolkit
+- Neural Network?
 
 ### Phase 3 - Musical Discovery and Analysis
-- Determine source for music
-    - Google search? Youtube?
-- Download and analyze tracks
+- Determine source for music and download
+    - Torrent download?
+- Analyze tracks
+    - "Audio Feature Extraction"
     - Chord and arpeggiation identification
     - Track component identification
 
 ### Phase 4 - Music Generation
 - Generate new note structures
-    - Neural Network training??
+    - Neural Network again??
 - Synthesis
     - Instrument selection
     - Generation of tones
